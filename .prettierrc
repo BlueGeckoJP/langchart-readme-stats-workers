@@ -1,6 +1,12 @@
 {
 	"printWidth": 140,
-	"singleQuote": true,
+	"singleQuote": false,
 	"semi": true,
-	"useTabs": true
+	"useTabs": true,
+	"trailingComma": "all",
+	"arrowParens": "always",
+	"endOfLine": "lf",
+	"objectWrap": "preserve",
+	"quoteProps": "consistent",
+	"plugins": ["prettier-plugin-organize-imports"]
 }
