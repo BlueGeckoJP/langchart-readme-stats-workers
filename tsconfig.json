@@ -8,8 +8,8 @@
 		"lib": ["es2024"],
 		/* Specify what JSX code is generated. */
 		"jsx": "react-jsx",
-		/* Use Preact's JSX runtime (satori consumes the resulting VNodes). */
-		"jsxImportSource": "preact",
+		/* Use satori's own JSX runtime (preact's types pull in lib.dom, which clashes with Workers types). */
+		"jsxImportSource": "satori/jsx",
 
 		/* Specify what module code is generated. */
 		"module": "es2022",
