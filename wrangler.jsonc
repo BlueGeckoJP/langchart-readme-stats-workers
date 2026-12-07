@@ -15,16 +15,33 @@
 	 * Bundle font files as binary (ArrayBuffer) modules for satori.
 	 * https://developers.cloudflare.com/workers/wrangler/bundling/#including-non-javascript-modules
 	 */
-	"rules": [{ "type": "Data", "globs": ["**/*.woff"], "fallthrough": true }],
+	"rules": [
+		{
+			"type": "Data",
+			"globs": [
+				"**/*.woff"
+			],
+			"fallthrough": true
+		}
+	],
 	/**
 	 * Language stats cache. The namespace is provisioned automatically on first deploy.
 	 * https://developers.cloudflare.com/kv/
 	 */
-	"kv_namespaces": [{ "binding": "CACHE" }],
+	"kv_namespaces": [
+		{
+			"binding": "CACHE",
+			"id": "5b6425f3837a49b092bc81eae36901f1"
+		}
+	],
 	/**
 	 * GitHub Personal Access Token. Set with `wrangler secret put GITHUB_TOKEN` (and `.dev.vars` locally).
 	 */
-	"secrets": { "required": ["GITHUB_TOKEN"] },
+	"secrets": {
+		"required": [
+			"GITHUB_TOKEN"
+		]
+	},
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
