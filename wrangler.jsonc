@@ -18,11 +18,9 @@
 	"rules": [
 		{
 			"type": "Data",
-			"globs": [
-				"**/*.woff"
-			],
-			"fallthrough": true
-		}
+			"globs": ["**/*.woff"],
+			"fallthrough": true,
+		},
 	],
 	/**
 	 * Language stats cache. The namespace is provisioned automatically on first deploy.
@@ -31,16 +29,14 @@
 	"kv_namespaces": [
 		{
 			"binding": "CACHE",
-			"id": "5b6425f3837a49b092bc81eae36901f1"
-		}
+			"id": "5b6425f3837a49b092bc81eae36901f1",
+		},
 	],
 	/**
 	 * GitHub Personal Access Token. Set with `wrangler secret put GITHUB_TOKEN` (and `.dev.vars` locally).
 	 */
 	"secrets": {
-		"required": [
-			"GITHUB_TOKEN"
-		]
+		"required": ["GITHUB_TOKEN"],
 	},
 	/**
 	 * Smart Placement

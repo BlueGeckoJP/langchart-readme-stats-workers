@@ -5,3 +5,12 @@
 allowBuilds:
   esbuild: true
   workerd: true
+overrides:
+  "@vitest/mocker@>=2.1.0-beta.7 <4.1.12": ^4.1.12
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
+  fflate@>=0.7.0 <0.7.5: ^0.7.5
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
+  undici@>=7.0.0 <7.30.1: ^7.30.1
+  ws@>=8.0.0 <8.23.0: ^8.23.0
+  zod@<4.6.6: ^4.6.6
